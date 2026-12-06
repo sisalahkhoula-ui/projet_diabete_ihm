@@ -1,0 +1,3 @@
+N°,Page / Écran,Canal,Problème,Source,Critère AFNOR,Gravité,Correction proposée,Statut
+1,Accueil,web,Le contact affiché est une adresse fictive (exemple.dz),Observation équipe,Signifiance des codes,Majeur,Remplacer par un contact réel,À corriger
+2,Résultat,web,Après un rafraîchissement (F5) la page affiche « Aucun résultat pour le moment »,Observation équipe,Gestion des erreurs,Mineur,Ajouter un message clair + bouton « Nouvelle analyse »,À corriger

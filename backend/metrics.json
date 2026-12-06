@@ -1,0 +1,13 @@
+{
+  "modele": "Régression logistique",
+  "exemples": 768,
+  "variables": 8,
+  "part_diabetiques": 0.349,
+  "exactitude": 0.734,
+  "precision": 0.607,
+  "rappel": 0.685,
+  "f1": 0.643,
+  "rappel_cv": 0.705,
+  "faux_negatifs": 17,
+  "diabetiques_test": 54
+}
